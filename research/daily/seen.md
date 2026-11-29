@@ -931,3 +931,13 @@
 2026-11-28 | Mutual Fund Survivorship (Carhart, Carpenter, Lynch & Musto, RFS 2002) | https://pages.stern.nyu.edu/~jcarpen0/pdfs/CarhartCarpenterLynchMusto.pdf
 2026-11-28 | Irrational Optimism (Dimson, Marsh & Staunton, FAJ 2004) | https://rpc.cfainstitute.org/research/financial-analysts-journal/2004/irrational-optimism
 2026-11-28 | VST: Verifiable Structured Transport for Auditable Agent-to-Agent Alpha Discovery | https://arxiv.org/pdf/2609.07065
+2026-11-29 | The Impact of Institutional Trading on Stock Prices (Lakonishok, Shleifer & Vishny, JFE 1992) | https://shleifer.scholars.harvard.edu/publications/impact-institutional-trading-stock-prices
+2026-11-29 | Momentum Investment Strategies, Portfolio Performance, and Herding (Grinblatt, Titman & Wermers, AER 1995) | scholar
+2026-11-29 | Mutual Fund Herding and the Impact on Stock Prices (Wermers, JF 1999) | https://terpconnect.umd.edu/~wermers/herding.pdf
+2026-11-29 | Herding and Feedback Trading by Institutional and Individual Investors (Nofsinger & Sias, JF 1999) | https://ideas.repec.org/a/bla/jfinan/v54y1999i6p2263-2295.html
+2026-11-29 | Institutional Investors and Equity Prices (Gompers & Metrick, QJE 2001) | https://www.nber.org/papers/w6723
+2026-11-29 | The Dynamics of Institutional and Individual Trading (Griffin, Harris & Topaloglu, JF 2003) | https://ideas.repec.org/a/bla/jfinan/v58y2003i6p2285-2320.html
+2026-11-29 | Institutional Herding (Sias, RFS 2004) | https://ideas.repec.org/a/oup/rfinst/v17y2004i1p165-206.html
+2026-11-29 | The Price Impact of Institutional Herding (Dasgupta, Prat & Verardo, RFS 2011) | https://personal.lse.ac.uk/VERARDOM/papers/PriceImpactHerding_RFS11.pdf
+2026-11-29 | Who Drove and Burst the Tech Bubble? (Griffin, Harris, Shu & Topaloglu, JF 2011) | https://aura.american.edu/articles/journal_contribution/Who_drove_and_burst_the_tech_bubble_/23890674/1/files/41888757.pdf
+2026-11-29 | It Depends on Where You Search: Institutional Investor Attention (Ben-Rephael, Da & Israelsen, RFS 2017) | https://www.abfer.org/media/abfer-events-2016/annual-conference/investment-finance/153-it-depends-on-where-you-search-a-comparison-of-institutional-and-retail-attention.pdf
