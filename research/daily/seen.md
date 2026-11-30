@@ -941,3 +941,13 @@
 2026-11-29 | The Price Impact of Institutional Herding (Dasgupta, Prat & Verardo, RFS 2011) | https://personal.lse.ac.uk/VERARDOM/papers/PriceImpactHerding_RFS11.pdf
 2026-11-29 | Who Drove and Burst the Tech Bubble? (Griffin, Harris, Shu & Topaloglu, JF 2011) | https://aura.american.edu/articles/journal_contribution/Who_drove_and_burst_the_tech_bubble_/23890674/1/files/41888757.pdf
 2026-11-29 | It Depends on Where You Search: Institutional Investor Attention (Ben-Rephael, Da & Israelsen, RFS 2017) | https://www.abfer.org/media/abfer-events-2016/annual-conference/investment-finance/153-it-depends-on-where-you-search-a-comparison-of-institutional-and-retail-attention.pdf
+2026-11-30 | Optimal Control of Execution Costs (Bertsimas & Lo, JFM 1998) | https://web.mit.edu/Alo/www/Papers/bertlo98.html
+2026-11-30 | Price Manipulation and Quasi-Arbitrage (Huberman & Stanzl, Econometrica 2004) | https://business.columbia.edu/faculty/research/price-manipulation-and-quasi-arbitrage
+2026-11-30 | Fluctuations and Response in Financial Markets (Bouchaud, Gefen, Potters & Wyart, QF 2004) | https://arxiv.org/abs/cond-mat/0307332
+2026-11-30 | Direct Estimation of Equity Market Impact (Almgren, Thum, Hauptmann & Li, Risk 2005) | https://www.cis.upenn.edu/~mkearns/finread/costestim.pdf
+2026-11-30 | Optimal Trading Strategy and Supply/Demand Dynamics (Obizhaeva & Wang, JFM 2013) | https://www.nber.org/papers/w11444
+2026-11-30 | No-Dynamic-Arbitrage and Market Impact (Gatheral, QF 2010) | scholar
+2026-11-30 | Optimal Execution Strategies in Limit Order Books with General Shape Functions (Alfonsi, Fruth & Schied, QF 2010) | https://arxiv.org/abs/0708.1756
+2026-11-30 | Anomalous Price Impact and the Critical Nature of Liquidity (Toth et al., PRX 2011) | https://arxiv.org/abs/1105.1694
+2026-11-30 | How Efficiency Shapes Market Impact (Farmer, Gerig, Lillo & Waelbroeck, QF 2013) | https://arxiv.org/pdf/1102.5457
+2026-11-30 | A Fully Consistent, Minimal Model for Non-Linear Market Impact (Donier, Bonart, Mastromatteo & Bouchaud, QF 2015) | https://arxiv.org/abs/1412.0141
