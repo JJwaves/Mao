@@ -951,3 +951,13 @@
 2026-11-30 | Anomalous Price Impact and the Critical Nature of Liquidity (Toth et al., PRX 2011) | https://arxiv.org/abs/1105.1694
 2026-11-30 | How Efficiency Shapes Market Impact (Farmer, Gerig, Lillo & Waelbroeck, QF 2013) | https://arxiv.org/pdf/1102.5457
 2026-11-30 | A Fully Consistent, Minimal Model for Non-Linear Market Impact (Donier, Bonart, Mastromatteo & Bouchaud, QF 2015) | https://arxiv.org/abs/1412.0141
+2026-12-01 | Annual Report Readability, Current Earnings, and Earnings Persistence (Li, JAE 2008) | https://ideas.repec.org/a/eee/jaecon/v45y2008i2-3p221-247.html
+2026-12-01 | Measuring Readability in Financial Disclosures (Loughran & McDonald, JF 2014) | https://ideas.repec.org/a/bla/jfinan/v69y2014i4p1643-1671.html
+2026-12-01 | Word Power: A New Approach for Content Analysis (Jegadeesh & Wu, JFE 2013) | https://www.nomura.com/events/global-quantitative-equity-conference/resources/upload/Word%20Power.pdf
+2026-12-01 | Using 10-K Text to Gauge Financial Constraints (Bodnaruk, Loughran & McDonald, JFQA 2015) | https://ideas.repec.org/a/cup/jfinqa/v50y2015i04p623-646_00.html
+2026-12-01 | Product Market Synergies and Competition in Mergers and Acquisitions (Hoberg & Phillips, RFS 2010) | https://www.nber.org/papers/w14289
+2026-12-01 | Text-Based Network Industries and Endogenous Product Differentiation (Hoberg & Phillips, JPE 2016) | https://www.nber.org/papers/w15991
+2026-12-01 | Industry Concentration and Average Stock Returns (Hou & Robinson, JF 2006) | https://ideas.repec.org/a/bla/jfinan/v61y2006i4p1927-1956.html
+2026-12-01 | The Limitations of Industry Concentration Measures (Ali, Klasa & Yeung, JFE 2009) | scholar
+2026-12-01 | Lazy Prices (Cohen, Malloy & Nguyen, JF 2020) | https://www.nber.org/papers/w25084
+2026-12-01 | Firm-Level Political Risk: Measurement and Effects (Hassan, Hollander, van Lent & Tahoun, QJE 2019) | https://www.bu.edu/econ/files/2019/05/Firm-levelPoliticalRisk.pdf
