@@ -961,3 +961,13 @@
 2026-12-01 | The Limitations of Industry Concentration Measures (Ali, Klasa & Yeung, JFE 2009) | scholar
 2026-12-01 | Lazy Prices (Cohen, Malloy & Nguyen, JF 2020) | https://www.nber.org/papers/w25084
 2026-12-01 | Firm-Level Political Risk: Measurement and Effects (Hassan, Hollander, van Lent & Tahoun, QJE 2019) | https://www.bu.edu/econ/files/2019/05/Firm-levelPoliticalRisk.pdf
+2026-12-02 | The Determinants of Credit Spread Changes (Collin-Dufresne, Goldstein & Martin, JF 2001) | https://archive.nyu.edu/bitstream/2451/27150/2/wpa03013.pdf
+2026-12-02 | The Cross-Section of Expected Corporate Bond Returns: Betas or Characteristics? (Gebhardt, Hvidkjaer & Swaminathan, JFE 2005) | https://ideas.repec.org/a/eee/jfinec/v75y2005i1p85-114.html
+2026-12-02 | The Illiquidity of Corporate Bonds (Bao, Pan & Wang, JF 2011) | https://dspace.mit.edu/bitstream/1721.1/75381/1/Pan_The%20illiquidity.pdf
+2026-12-02 | Liquidity Risk and Expected Corporate Bond Returns (Lin, Wang & Wu, JFE 2011) | https://ideas.repec.org/a/eee/jfinec/v99y2011i3p628-650.html
+2026-12-02 | How Much of the Corporate-Treasury Yield Spread Is Due to Credit Risk? (Huang & Huang, RAPS 2012) | https://archive.nyu.edu/handle/2451/26768
+2026-12-02 | Momentum in Corporate Bond Returns (Jostova, Nikolova, Philipov & Stahel, RFS 2013) | https://www.fdic.gov/analysis/cfr/working-papers/2010/2010-04.pdf
+2026-12-02 | Common Risk Factors in the Cross-Section of Corporate Bond Returns (Bai, Bali & Wen, JFE 2019) | https://faculty.georgetown.edu/qw50/RiskFactor.pdf
+2026-12-02 | Priced Risk in Corporate Bonds (Dickerson, Mueller & Robotti, JFE 2023) | https://wrap.warwick.ac.uk/178961
+2026-12-02 | Corporate Bond Factors: Replication Failures and a New Framework (Dick-Nielsen, Feldhutter, Pedersen & Stolborg, WP) | https://www.aqr.com/insights/research/working-paper/corporate-bond-factors-replication-failures-and-a-new-framework
+2026-12-02 | Common Factors in Corporate Bond Returns (Israel, Palhares & Richardson, JOIM) | https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Common-Factors-in-Corporate-Bond-Returns.pdf
