@@ -971,3 +971,13 @@
 2026-12-02 | Priced Risk in Corporate Bonds (Dickerson, Mueller & Robotti, JFE 2023) | https://wrap.warwick.ac.uk/178961
 2026-12-02 | Corporate Bond Factors: Replication Failures and a New Framework (Dick-Nielsen, Feldhutter, Pedersen & Stolborg, WP) | https://www.aqr.com/insights/research/working-paper/corporate-bond-factors-replication-failures-and-a-new-framework
 2026-12-02 | Common Factors in Corporate Bond Returns (Israel, Palhares & Richardson, JOIM) | https://www.aqr.com/-/media/AQR/Documents/Journal-Articles/Common-Factors-in-Corporate-Bond-Returns.pdf
+2026-12-03 | The Stock Market Valuation of Research and Development Expenditures (Chan, Lakonishok & Sougiannis, JF 2001) | https://www.nber.org/papers/w7223
+2026-12-03 | Long-Term Abnormal Returns and Operating Performance Following R&D Increases (Eberhart, Maxwell & Siddique, JF 2004) | scholar
+2026-12-03 | Market Value and Patent Citations (Hall, Jaffe & Trajtenberg, RAND 2005) | https://eml.berkeley.edu/~bhhall/papers/HallJaffeTrajtenberg_RJEjan04.pdf
+2026-12-03 | Technological Revolutions and Stock Prices (Pastor & Veronesi, AER 2009) | https://people.duke.edu/~rampini/PastorVeronesi2009.pdf
+2026-12-03 | Misvaluing Innovation (Cohen, Diether & Malloy, RFS 2013) | https://scholarsarchive.byu.edu/facpub/9209
+2026-12-03 | Innovative Efficiency and Stock Returns (Hirshleifer, Hsu & Li, JFE 2013) | scholar
+2026-12-03 | Technological Innovation, Resource Allocation, and Growth (Kogan, Papanikolaou, Seru & Stoffman, QJE 2017) | https://www.nber.org/papers/w17769
+2026-12-03 | Innovative Originality, Profitability, and Stock Returns (Hirshleifer, Hsu & Li, RFS 2018) | scholar
+2026-12-03 | The Use and Misuse of Patent Data (Lerner, Karolyi & Seru, RFS 2022) | https://www.nber.org/papers/w24053
+2026-12-03 | Research & Development Expenditures (CLS 实务版, LSV Asset) | https://www.lsvasset.com/pdf/research-papers/Research-&-Development-Expenditures.pdf
