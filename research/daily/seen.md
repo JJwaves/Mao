@@ -981,3 +981,13 @@
 2026-12-03 | Innovative Originality, Profitability, and Stock Returns (Hirshleifer, Hsu & Li, RFS 2018) | scholar
 2026-12-03 | The Use and Misuse of Patent Data (Lerner, Karolyi & Seru, RFS 2022) | https://www.nber.org/papers/w24053
 2026-12-03 | Research & Development Expenditures (CLS 实务版, LSV Asset) | https://www.lsvasset.com/pdf/research-papers/Research-&-Development-Expenditures.pdf
+2026-12-04 | Man vs. Machine Learning: The Term Structure of Earnings Expectations and Conditional Biases (van Binsbergen-Han-Lopez-Lira, RFS 2023) | https://openaccess.city.ac.uk/id/eprint/28039/16/hhac085.pdf
+2026-12-04 | From Man vs. Machine to Man + Machine: The Art and AI of Stock Analyses (Cao-Jiang-Wang-Yang, JFE 2024) | https://www.nber.org/papers/w28800
+2026-12-04 | Human Versus Machine: Robo-Analyst and Traditional Research Analyst Investment Recommendations (Coleman-Merkley-Pacelli, TAR 2022) | scholar
+2026-12-04 | FinTechs and the Market for Financial Analysis (Grennan-Michaely, JFQA 2021) | https://www.cambridge.org/core/services/aop-cambridge-core/content/view/72E97653D6A08AB954C625DB1B46B2FF/S0022109020000721a.pdf/div-class-title-fintechs-and-the-market-for-financial-analysis-div.pdf
+2026-12-04 | Agnostic Fundamental Analysis Works (Bartram-Grinblatt, JFE 2018) | https://wrap.warwick.ac.uk/id/eprint/86183
+2026-12-04 | Man vs. Machine: Comparing Discretionary and Systematic Hedge Fund Performance (Harvey-Rattray-Sinclair-van Hemert, JPM 2017) | https://people.duke.edu/~charvey/Research/Published_Papers/P130_Man_vs_machine.pdf
+2026-12-04 | Big Data as a Governance Mechanism (Zhu, RFS 2019) | scholar
+2026-12-04 | Does Alternative Data Improve Financial Forecasting? The Horizon Effect (Dessaint-Foucault-Frésard, JF 2024) | https://www.nhh.no/contentassets/8dc1ea0a8b7a4fa0a3c7b549729ad2de/dff_17072021.pdf
+2026-12-04 | Selecting Directors Using Machine Learning (Erel-Stern-Tan-Weisbach, RFS 2021) | https://www.nber.org/papers/w24435
+2026-12-04 | How to Talk When a Machine Is Listening: Corporate Disclosure in the Age of AI (Cao-Jiang-Yang-Zhang, RFS 2023) | https://www.nber.org/papers/w27950
