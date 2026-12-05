@@ -991,3 +991,14 @@
 2026-12-04 | Does Alternative Data Improve Financial Forecasting? The Horizon Effect (Dessaint-Foucault-Frésard, JF 2024) | https://www.nhh.no/contentassets/8dc1ea0a8b7a4fa0a3c7b549729ad2de/dff_17072021.pdf
 2026-12-04 | Selecting Directors Using Machine Learning (Erel-Stern-Tan-Weisbach, RFS 2021) | https://www.nber.org/papers/w24435
 2026-12-04 | How to Talk When a Machine Is Listening: Corporate Disclosure in the Age of AI (Cao-Jiang-Yang-Zhang, RFS 2023) | https://www.nber.org/papers/w27950
+2026-12-05 | The Mispricing of Abnormal Accruals (Xie, TAR 2001) | https://cuhk.edu.hk/acy2/workshop/June2009Wasley/Xie_AR_01.pdf
+2026-12-05 | Accrual Reliability, Earnings Persistence and Stock Prices (Richardson-Sloan-Soliman-Tuna, JAE 2005) | https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/0501.pdf
+2026-12-05 | Do Investors Overvalue Firms with Bloated Balance Sheets? (Hirshleifer-Hou-Teoh-Zhang, JAE 2004) | https://econpapers.repec.org/RePEc:eee:jaecon:v:38:y:2004:i::p:297-331
+2026-12-05 | Accrued Earnings and Growth (Fairfield-Whisenant-Yohn, TAR 2003) | scholar
+2026-12-05 | The Quality of Accruals and Earnings: The Role of Accrual Estimation Errors (Dechow-Dichev, TAR 2002) | scholar
+2026-12-05 | Errors in Estimating Accruals: Implications for Empirical Research (Hribar-Collins, JAR 2002) | https://ideas.repec.org/a/bla/joares/v40y2002i1p105-134.html
+2026-12-05 | The Detection of Earnings Manipulation (Beneish, FAJ 1999) | https://ideas.repec.org/a/taf/ufajxx/v55y1999i5p24-36.html
+2026-12-05 | Earnings Manipulation and Expected Returns (Beneish-Lee-Nichols, FAJ 2013) | https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/a/855/files/2020/07/Earnings-Manipulation-and-Expected-Returns.pdf
+2026-12-05 | Earnings Management and the Long-Run Market Performance of Initial Public Offerings (Teoh-Welch-Wong, JF 1998) | https://escholarship.org/content/qt0166w6hg/qt0166w6hg.pdf
+2026-12-05 | Do Analysts and Auditors Use Information in Accruals? (Bradshaw-Richardson-Sloan, JAR 2001) | https://ideas.repec.org/a/bla/joares/v39y2001i1p45-74.html
+2026-12-05 | Going, Going, Gone? The Apparent Demise of the Accruals Anomaly (Green-Hand-Soliman, MS 2011) | https://ideas.repec.org/a/inm/ormnsc/v57y2011i5p797-816.html
