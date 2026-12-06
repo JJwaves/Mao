@@ -1002,3 +1002,15 @@
 2026-12-05 | Earnings Management and the Long-Run Market Performance of Initial Public Offerings (Teoh-Welch-Wong, JF 1998) | https://escholarship.org/content/qt0166w6hg/qt0166w6hg.pdf
 2026-12-05 | Do Analysts and Auditors Use Information in Accruals? (Bradshaw-Richardson-Sloan, JAR 2001) | https://ideas.repec.org/a/bla/joares/v39y2001i1p45-74.html
 2026-12-05 | Going, Going, Gone? The Apparent Demise of the Accruals Anomaly (Green-Hand-Soliman, MS 2011) | https://ideas.repec.org/a/inm/ormnsc/v57y2011i5p797-816.html
+2026-12-06 | Liquidity and Market Structure (Grossman-Miller, JF 1988) | https://www.nber.org/papers/w2641.pdf
+2026-12-06 | Evidence of Predictable Behavior of Security Returns (Jegadeesh, JF 1990) | https://econpapers.repec.org/RePEc:bla:jfinan:v:45:y:1990:i:3:p:881-98
+2026-12-06 | Fads, Martingales, and Market Efficiency (Lehmann, QJE 1990) | https://www.nber.org/papers/w2533.pdf
+2026-12-06 | Trading Volume and Serial Correlation in Stock Returns (Campbell-Grossman-Wang, QJE 1993) | https://dash.harvard.edu/bitstream/1/3128710/2/campbell_trading.pdf
+2026-12-06 | Liquidity and Autocorrelations in Individual Stock Returns (Avramov-Chordia-Goyal, JF 2006) | https://ideas.repec.org/a/bla/jfinan/v61y2006i5p2365-2394.html
+2026-12-06 | Stock Market Declines and Liquidity (Hameed-Kang-Viswanathan, JF 2010) | https://ideas.repec.org/a/bla/jfinan/v65y2010i1p257-293.html
+2026-12-06 | Price Pressures (Hendershott-Menkveld, JFE 2014) | https://faculty.haas.berkeley.edu/hender/price_pressures.pdf
+2026-12-06 | A Closer Look at the Short-Term Return Reversal (Da-Liu-Schaumburg, MS 2014) | https://business.columbia.edu/sites/default/files-efs/pubfiles/11568/str1.pdf
+2026-12-06 | News-Driven Return Reversals: Liquidity Provision ahead of Earnings Announcements (So-Wang, JFE 2014) | https://dspace.mit.edu/handle/1721.1/119665
+2026-12-06 | Another Look at Trading Costs and Short-Term Reversal Profits (de Groot-Huij-Zhou, JBF 2012) | https://ideas.repec.org/a/eee/jbfina/v36y2012i2p371-382.html
+2026-12-06 | Short-Term Momentum (Medhat-Schmeling, RFS 2022) | https://repec.cepr.org/repec/cpr/ceprdp/DP15857.pdf
+2026-12-06 | CosmosAlpha: Multi-Relational Graph Search for LLM-Driven Alpha Mining (arXiv 2611.04555) | https://arxiv.org/pdf/2611.04555
