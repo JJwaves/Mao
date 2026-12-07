@@ -1014,3 +1014,13 @@
 2026-12-06 | Another Look at Trading Costs and Short-Term Reversal Profits (de Groot-Huij-Zhou, JBF 2012) | https://ideas.repec.org/a/eee/jbfina/v36y2012i2p371-382.html
 2026-12-06 | Short-Term Momentum (Medhat-Schmeling, RFS 2022) | https://repec.cepr.org/repec/cpr/ceprdp/DP15857.pdf
 2026-12-06 | CosmosAlpha: Multi-Relational Graph Search for LLM-Driven Alpha Mining (arXiv 2611.04555) | https://arxiv.org/pdf/2611.04555
+2026-12-07 | What Drives Firm-Level Stock Returns? (Vuolteenaho, JF 2002) | https://www.nber.org/papers/w8240
+2026-12-07 | Bad Beta, Good Beta (Campbell-Vuolteenaho, AER 2004) | https://nber.org/papers/w9509
+2026-12-07 | The Value Spread (Cohen-Polk-Vuolteenaho, JF 2003) | https://personal.lse.ac.uk/polk/research/jofi_5802005.pdf
+2026-12-07 | Inflation Illusion and Stock Prices (Campbell-Vuolteenaho, AER P&P 2004) | https://www.nber.org/system/files/working_papers/w10263/w10263.pdf
+2026-12-07 | Money Illusion in the Stock Market: The Modigliani-Cohn Hypothesis (Cohen-Polk-Vuolteenaho, QJE 2005) | https://www.nber.org/system/files/working_papers/w11018/w11018.pdf
+2026-12-07 | Growth or Glamour? Fundamentals and Systematic Risk in Stock Returns (Campbell-Polk-Vuolteenaho, RFS 2010) | https://personal.lse.ac.uk/polk/research/gorg.pdf
+2026-12-07 | Return Decomposition (Chen-Zhao, RFS 2009) | https://ideas.repec.org/a/oup/rfinst/v22y2009i12p5213-5249.html
+2026-12-07 | Pitfalls in VAR Based Return Decompositions: A Clarification (Engsted-Pedersen-Tanggaard, JBF 2012) | https://repec.econ.au.dk/repec/creates/rp/10/rp10_09.pdf
+2026-12-07 | Hard Times (Campbell-Giglio-Polk, RAPS 2013) | https://www.nber.org/papers/w16222
+2026-12-07 | What Drives Anomaly Returns? (Lochstoer-Tetlock, JF 2020) | https://conference.nber.org/conf_papers/f105413/f105413.pdf

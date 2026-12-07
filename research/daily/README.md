@@ -7,6 +7,7 @@
 
 | 日期 | 篇数 | 主题概要 |
 |------|------|---------|
+| [2026-12-07](./2026-12-07.md) | 10 | 收益分解专题:Vuolteenaho 公司层、Bad Beta Good Beta、价值价差、通胀/货币幻觉收官、Chen-Zhao vs EPT 方法战、Hard Times、异象 CF 之源 |
 | [2026-12-06](./2026-12-06.md) | 12 | 短期反转与流动性提供专题:GM 即时性理论、Jegadeesh/Lehmann 双奠基、CGW 量价、HM 价格压力、So-Wang 财报前反转、M-S 换手修正、CosmosAlpha 新收 |
 | [2026-12-05](./2026-12-05.md) | 11 | 应计解剖专题:Xie 可操纵应计、RSST 可靠性、NOA 膨胀与增长效应、DD 质量度量、M-score 双联、IPO 盈余管理、守门人失灵、HC 度量审计、GHS 衰减 |
 | [2026-12-04](./2026-12-04.md) | 10 | 人vs机器专题:vBHL ML 盈利预测基准、Man+Machine 互补、robo-analyst、FinTech 众智、另类数据期限效应、"机器在听"反身性 |
