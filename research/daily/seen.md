@@ -1024,3 +1024,13 @@
 2026-12-07 | Pitfalls in VAR Based Return Decompositions: A Clarification (Engsted-Pedersen-Tanggaard, JBF 2012) | https://repec.econ.au.dk/repec/creates/rp/10/rp10_09.pdf
 2026-12-07 | Hard Times (Campbell-Giglio-Polk, RAPS 2013) | https://www.nber.org/papers/w16222
 2026-12-07 | What Drives Anomaly Returns? (Lochstoer-Tetlock, JF 2020) | https://conference.nber.org/conf_papers/f105413/f105413.pdf
+2026-12-08 | Style Investing (Barberis-Shleifer, JFE 2003) | https://nicholasbarberis.github.io/jfe_final.pdf
+2026-12-08 | Comovement (Barberis-Shleifer-Wurgler, JFE 2005) | https://www.nber.org/papers/w8895.pdf
+2026-12-08 | Excess Comovement of Stock Returns: Evidence from Nikkei 225 Weights (Greenwood, RFS 2008) | https://econpapers.repec.org/RePEc:oup:rfinst:v:21:y:2008:i:3:p:1153-1186
+2026-12-08 | Connected Stocks (Anton-Polk, JF 2014) | https://personal.lse.ac.uk/polk/research/ConnectedStocks.pdf
+2026-12-08 | Stock Price Fragility (Greenwood-Thesmar, JFE 2011) | https://tevgeniou.github.io/EquityRiskFactors/bibliography/Fragility.pdf
+2026-12-08 | An Institutional Theory of Momentum and Reversal (Vayanos-Woolley, RFS 2013) | https://nber.org/papers/w14523
+2026-12-08 | Style-Related Comovement: Fundamentals or Labels? (Boyer, JF 2011) | https://scholarsarchive.byu.edu/facpub/8928
+2026-12-08 | Retail Investor Sentiment and Return Comovements (Kumar-Lee, JF 2006) | https://users.nber.org/~confer/2004/bfs04/lee.pdf
+2026-12-08 | Price-Based Return Comovement (Green-Hwang, JFE 2009) | https://www.nber.org/system/files/working_papers/w13762/w13762.pdf
+2026-12-08 | Comomentum: Inferring Arbitrage Activity from Return Correlations (Lou-Polk, RFS 2022) | https://personal.lse.ac.uk/polk/research/hhab117.pdf
