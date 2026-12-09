@@ -1034,3 +1034,13 @@
 2026-12-08 | Retail Investor Sentiment and Return Comovements (Kumar-Lee, JF 2006) | https://users.nber.org/~confer/2004/bfs04/lee.pdf
 2026-12-08 | Price-Based Return Comovement (Green-Hwang, JFE 2009) | https://www.nber.org/system/files/working_papers/w13762/w13762.pdf
 2026-12-08 | Comomentum: Inferring Arbitrage Activity from Return Correlations (Lou-Polk, RFS 2022) | https://personal.lse.ac.uk/polk/research/hhab117.pdf
+2026-12-09 | Characteristics of Risk and Return in Risk Arbitrage (Mitchell-Pulvino, JF 2001) | https://www.johnhcochrane.com/s/mitchell-pulvino-characteristics-of-risk-and-return-JF.pdf
+2026-12-09 | Limited Arbitrage in Mergers and Acquisitions (Baker-Savasoglu, JFE 2002) | https://ideas.repec.org/a/eee/jfinec/v64y2002i1p91-115.html
+2026-12-09 | Price Pressure around Mergers (Mitchell-Pulvino-Stafford, JF 2004) | https://www.johnhcochrane.com/s/mitchell_price_pressure_JF.pdf
+2026-12-09 | New Evidence and Perspectives on Mergers (Andrade-Mitchell-Stafford, JEP 2001) | https://ideas.repec.org/a/aea/jecper/v15y2001i2p103-120.html
+2026-12-09 | Glamour, Value and the Post-Acquisition Performance of Acquiring Firms (Rau-Vermaelen, JFE 1998) | https://people.bath.ac.uk/mnsrf/Teaching%202011/IB/Literature/MandA/Rau.pdf
+2026-12-09 | Wealth Destruction on a Massive Scale? (Moeller-Schlingemann-Stulz, JF 2005) | https://nber.org/system/files/working_papers/w10200/w10200.pdf
+2026-12-09 | Stock Market Driven Acquisitions (Shleifer-Vishny, JFE 2003) | https://dash.harvard.edu/bitstream/handle/1/30748164/stockmarketdrivenacquisitionsf.pdf?sequence=1
+2026-12-09 | Do Stock Mergers Create Value for Acquirers? (Savor-Lu, JF 2009) | https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Stock_Mergers_Value.pdf
+2026-12-09 | No News Is News: Do Markets Underreact to Nothing? (Giglio-Shue, RFS 2014) | https://www.nber.org/papers/w18914.pdf
+2026-12-09 | The Shrinking Merger Arbitrage Spread (Jetley-Ji, FAJ 2010) | https://ideas.repec.org/a/taf/ufajxx/v66y2010i2p54-68.html
